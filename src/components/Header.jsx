@@ -37,7 +37,7 @@ const Header = ({ theme, toggleTheme }) => {
             <span></span>
             <span></span>
           </div>
-          <span className="logo-text">Brand<span>Logo</span></span>
+          <span className="logo-text">I'm<span> Isaac Ear</span></span>
         </a>
 
         {/* Desktop Navigation */}

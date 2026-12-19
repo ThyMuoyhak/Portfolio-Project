@@ -66,13 +66,13 @@ const HeroSection = () => {
     const draw = () => {
       if (!isVisible) return;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      
+
       const cx = canvas.width / dpr / 2;
       const cy = canvas.height / dpr / 2;
       rotX += 0.003;
       rotY += 0.005;
 
-      // ទាញយកពណ៌ពី CSS Variables តាម Theme
+      // Pull colors from CSS variables for theming
       const computedStyle = getComputedStyle(document.body);
       const lineColor = computedStyle.getPropertyValue('--globe-line').trim();
       const dotColor = computedStyle.getPropertyValue('--globe-dot').trim();
@@ -138,12 +138,13 @@ const HeroSection = () => {
           </div>
           <h1 className="hero-title">
             <span className="hero-line"><span className="hero-word">Hi, I'm</span></span>
-            <span className="hero-line"><span className="hero-word gradient">Alex Carter</span></span>
-            <span className="hero-line"><span className="hero-word">Creative Developer</span></span>
+            <span className="hero-line"><span className="hero-word gradient">Isaac Ear</span></span>
+            <span className="hero-line"><span className="hero-word">Entrepreneur</span></span>
           </h1>
           <p className="hero-subtitle">
-            I design and build fast, modern websites and web apps
-            that turn ideas into unforgettable digital experiences.
+            I'm a self-employed professional who transitions from simply trading
+            time for client project fees into building a scalable, systemized
+            business around my skills.
           </p>
           <div className="hero-actions">
             <a href="#contact" className="hero-btn primary"><span>Let's Talk</span></a>
@@ -158,4 +159,5 @@ const HeroSection = () => {
     </section>
   );
 };
+
 export default HeroSection;
