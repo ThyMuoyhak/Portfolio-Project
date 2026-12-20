@@ -115,14 +115,22 @@ const Contact = () => {
             Get In Touch
           </div>
           <h2 className="contact-title">Let's Work Together</h2>
-          
         </div>
 
-        {/* 2-column layout: info left, form right */}
-        <div className="contact-grid">
+        {/* 2-column layout: equal left & right */}
+        <div
+          className="contact-grid"
+          style={{
+            display: 'grid',
+            gridTemplateColumns: '1fr 1fr',
+            gap: '2.5rem',
+            alignItems: 'stretch',
+            width: '100%',
+          }}
+        >
 
           {/* ===== Left: info panel ===== */}
-          <div className="contact-info">
+          <div className="contact-info" style={{ height: '100%', width: '100%' }}>
             <div className="contact-info-cards">
               {contactItems.map((item, index) => (
                 <a
@@ -159,7 +167,7 @@ const Contact = () => {
           </div>
 
           {/* ===== Right: form ===== */}
-          <form className="contact-form" onSubmit={handleSubmit}>
+          <form className="contact-form" onSubmit={handleSubmit} style={{ height: '100%', width: '100%' }}>
             <div className="contact-form-row">
               <div className="contact-field">
                 <label className="contact-label" htmlFor="name">Full Name</label>
