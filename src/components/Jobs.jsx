@@ -23,7 +23,7 @@ const Jobs = () => {
       company: 'TechNova Co., Ltd.',
       type: 'Full-time',
       location: 'Phnom Penh (Hybrid)',
-      salary: '$',
+      salary: '',
       desc: 'Build modern, high-performance web apps with React and TypeScript. Lead UI architecture and mentor junior devs.',
       tags: ['React', 'TypeScript', 'Next.js'],
       icon: (
@@ -39,7 +39,7 @@ const Jobs = () => {
       company: 'Pixel Studio',
       type: 'Full-time',
       location: 'Remote',
-      salary: '$',
+      salary: '',
       desc: 'Design intuitive, beautiful interfaces for web and mobile. Create design systems and interactive prototypes in Figma.',
       tags: ['Figma', 'Prototyping', 'Design System'],
       icon: (
@@ -56,7 +56,7 @@ const Jobs = () => {
       company: 'CloudBase Solutions',
       type: 'Full-time',
       location: 'Phnom Penh',
-      salary: '$',
+      salary: '',
       desc: 'Build scalable REST/GraphQL APIs with Node.js and PostgreSQL. Optimize database queries and microservices.',
       tags: ['Node.js', 'PostgreSQL', 'GraphQL'],
       icon: (
@@ -73,7 +73,7 @@ const Jobs = () => {
       company: 'FreshWorks KH',
       type: 'Contract',
       location: 'Remote',
-      salary: '$',
+      salary: '',
       desc: 'Develop cross-platform mobile apps with Flutter. Integrate Firebase auth, push notifications, and real-time data.',
       tags: ['Flutter', 'Firebase', 'Dart'],
       icon: (
