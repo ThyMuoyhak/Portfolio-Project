@@ -132,10 +132,7 @@ const HeroSection = () => {
     <section id="home" className={`hero ${scrollProgress < 0.5 ? 'visible' : ''}`}>
       <div className="container hero-2col">
         <div className="hero-text-col" style={{ opacity: 1 - scrollProgress * 1.5, transform: `translateY(${scrollProgress * -100}px)` }}>
-          <div className="hero-badge">
-            <span className="hero-badge-dot"></span>
-            Available for new projects
-          </div>
+          
           <h1 className="hero-title">
             <span className="hero-line"><span className="hero-word">Hi, I'm</span></span>
             <span className="hero-line"><span className="hero-word gradient">Isaac Ear</span></span>

@@ -30,16 +30,7 @@ const Header = ({ theme, toggleTheme }) => {
   return (
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="container header-container">
-        {/* Logo */}
-        <a href="#home" className="logo">
-          <div className="logo-icon">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-          <span className="logo-text">I'm<span> Isaac Ear</span></span>
-        </a>
-
+       
         {/* Desktop Navigation */}
         <nav className="nav-desktop">
           <ul className="nav-list">
@@ -76,14 +67,7 @@ const Header = ({ theme, toggleTheme }) => {
             )}
           </button>
 
-          {/* CTA Button */}
-          <a href="#contact" className="cta-button">
-            <span>Get Started</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
-          </a>
-
+         
           {/* Mobile Menu Toggle */}
           <button
             className={`mobile-toggle ${isMobileMenuOpen ? 'active' : ''}`}
