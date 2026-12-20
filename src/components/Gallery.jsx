@@ -5,7 +5,7 @@ const Gallery = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef(null);
 
-  // ចលនាពេលអូសមកដល់ (Replay Animation)
+  // Scroll-reveal animation (replays on enter)
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => setIsVisible(entry.isIntersecting),
@@ -15,7 +15,7 @@ const Gallery = () => {
     return () => observer.disconnect();
   }, []);
 
-  // ទិន្នន័យសម្រាប់ ៤ ជួរឈរ (អ្នកអាចប្តូរអក្សរ និង Icon បានតាមចិត្ត)
+  // 4 columns data
   const galleryItems = [
     {
       id: 1,
@@ -27,23 +27,23 @@ const Gallery = () => {
           <line x1="8" y1="21" x2="16" y2="21"></line>
           <line x1="12" y1="17" x2="12" y2="21"></line>
         </svg>
-      )
+      ),
     },
     {
       id: 2,
       title: 'Development',
-      desc: 'Clean, scalable and high-performance code.',
+      desc: 'Schedule, scalable and project management',
       icon: (
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <polyline points="16 18 22 12 16 6"></polyline>
           <polyline points="8 6 2 12 8 18"></polyline>
         </svg>
-      )
+      ),
     },
     {
       id: 3,
-      title: 'UI / UX',
-      desc: 'Intuitive experiences that users love to use.',
+      title: 'Architectural Design',
+      desc: 'Concept, sustainable and creative',
       icon: (
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
@@ -51,26 +51,26 @@ const Gallery = () => {
           <path d="M2 2l7.586 7.586"></path>
           <circle cx="11" cy="11" r="2"></circle>
         </svg>
-      )
+      ),
     },
     {
       id: 4,
-      title: 'Branding',
-      desc: 'Building strong, memorable brand identities.',
+      title: 'Trade',
+      desc: 'Building strong memorable connection',
       icon: (
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
           <line x1="7" y1="7" x2="7.01" y2="7"></line>
         </svg>
-      )
-    }
+      ),
+    },
   ];
 
   return (
     <section id="gallery" className={`gallery-section ${isVisible ? 'visible' : ''}`} ref={sectionRef}>
       <div className="container">
-        
-        {/* Header ខាងលើ */}
+
+        {/* Header */}
         <div className="gallery-header">
           <div className="gallery-eyebrow">
             <span className="gallery-eyebrow-line"></span>
@@ -79,11 +79,11 @@ const Gallery = () => {
           <h2 className="gallery-title">What I Do</h2>
         </div>
 
-        {/* បង្ហាញ ៤ ជួរឈរ (Grid) */}
+        {/* 4-column Grid */}
         <div className="gallery-grid">
           {galleryItems.map((item, index) => (
-            <div 
-              key={item.id} 
+            <div
+              key={item.id}
               className="gallery-card"
               style={{ transitionDelay: `${index * 0.15}s` }}
             >
